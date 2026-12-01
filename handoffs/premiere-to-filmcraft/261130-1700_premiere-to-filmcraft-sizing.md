@@ -3,6 +3,12 @@
 261130 17:00 PT. For the next Claude session that moves Diego's SKO27 Premiere project into FilmCraft.
 It is read-only research: nothing here changes a project file.
 
+> **Corrections, 261130 21:30.** Read `../sko27/261130-2130_SKO27_LEDGER.md` alongside this one.
+> - The job folder is now `/Volumes/IC_23/26_SKO_27/`.
+> - The conversion was `prwrite.project_to_xmeml` → FCP7 XML → FilmCraft.
+> - "Every pixel aspect ratio is square" below is wrong. It read the track items, not the media. 22 media items are tagged 16:15 or 6:5, and the FilmCraft session fixed them through Interpret Footage.
+> - The FilmCraft session also found and fixed disabled clips, fake speeds, fades and audio. See the ledger, section 4.
+
 **What this is based on:**
 - FilmCraft source at `storytold/filmcraft` commit `431d5df` (261129), read directly. The importers are in `crates/interchange/src/`.
 - The titles of FilmCraft's GitHub issues.
